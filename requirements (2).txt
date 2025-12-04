@@ -1,0 +1,6 @@
+selenium
+playwright
+beautifulsoup4
+pandas
+sqlite3
+apache-airflow
